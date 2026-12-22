@@ -47,7 +47,7 @@ jobs:
         run: |
           cd neuroglancer
           git fetch --tags
-          latestTag="zarr_vectors_working"
+          latestTag="master"
           echo $latestTag
           git checkout $latestTag
           cd ..
@@ -57,7 +57,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: jimmyjam100/neuroglancer
-          ref: zarr_vectors_working
+          ref: master
           fetch-depth: 0
           path: neuroglancer
           
